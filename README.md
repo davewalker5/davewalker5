@@ -26,6 +26,7 @@ I enjoy collecting observations and turning them into useful, queryable datasets
 - [ReefFrame](https://github.com/davewalker5/ReefFrame) — enhancement of underwater video footage and extraction of still images for subsequent examination and identification
 - [FishTrack](https://github.com/davewalker5/FishTrack) — detect, segment and track fish in underwater video using computer vision and AI
 - [ReefTag](https://github.com/davewalker5/ReefTag) — annotation and species identification in underwater photographs, with observation provenance and transfer to Nature Recorder
+- [ShoalSim](https://github.com/davewalker5/ShoalSim) - an interactive, agent-based simulation for exploring emergent collective behaviour in fish shoals and schools
 - [FossilTracker](https://github.com/davewalker5/FossilTracker) — fossil collection catalogue with taxonomy, provenance and geological context
 - [PlateLibrary](https://github.com/davewalker5/PlateLibrary) — microscopy investigation and specimen plate library
 - [FlightRecorder](https://github.com/davewalker5/FlightRecorder), [ShippingRecorder](https://github.com/davewalker5/ShippingRecorder) and [DroneFlightLog](https://github.com/davewalker5/DroneFlightLog) — personal observational logbooks
